@@ -1,3 +1,3 @@
 Welcome to the Gradescope TOA Visualization wiki!
 
-I created this project to expand upon Colin Castleberry's hierarchical network of tags used by a UIUC course for Gradescope assessments.
+I created this project to expand upon Colin Castleberry, PhD.'s hierarchical network of tags used by a UIUC course for Gradescope assessments. This visualization creates a physics-based simulation that treats tags as nodes and connects them both logically (in the hierarchical network) and by intersectionality (whenever two unrelated tags appear together on the same question).
